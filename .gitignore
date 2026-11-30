@@ -12,3 +12,8 @@ loot/screenshots/
 
 # Offline map tiles (downloaded via scripts/download_tiles.sh)
 web/vendor/tiles/
+
+# Vendored Pwnagotchi virtualenv & runtime state
+vendor/.pwn-venv/
+config/pwnagotchi/
+loot/Pwnagotchi/

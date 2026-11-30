@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-RaspyJack Payload -- Pwnagotchi
-================================
+RaspyJack Payload -- Raspygotchi (Lite)
+=======================================
 Author: 7h30th3r0n3
 
 Automated WiFi handshake and PMKID hunter with pixel-art face UI.
@@ -1377,7 +1377,7 @@ def _draw_face(lcd, font_obj, font_sm):
     mode_str = "+".join(mode_parts) or "IDLE"
 
     hdr_h = rj_theme.draw_app_header(
-        d, w, "EMBERGOTCHI", fonts,
+        d, w, "RASPYGOTCHI LITE" if wide else "RASPYGOTCHI", fonts,
         badge="HUNT" if cap else "IDLE",
         right_text=f"UP {uptime}" if wide else "",
         right_pill=f"CH {ch} | {mode_str}" if wide else "",

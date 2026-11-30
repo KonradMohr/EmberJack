@@ -5518,6 +5518,7 @@ class DisposableMenu:
             [" DNS Spoofing",   "aj"],     # j
             [" Network info",   ShowInfo], # appel direct
             [" WiFi Manager",   "aw"],     # w
+            [" Pwnagotchi",     partial(exec_payload, "wifi/pwnagotchi")],
             [" Bluetooth",      partial(exec_payload, "utilities/bluetooth_manager")],
             [" Audio",          partial(exec_payload, "utilities/audio_manager")],
             [" Other features", "ag"],     # g
@@ -5897,6 +5898,7 @@ MENU_DESCRIPTIONS = {
     " DNS Spoofing": "Redirect DNS\nqueries to fake\nphishing sites",
     " Network info": "Display current\nnetwork interface\nand IP information",
     " WiFi Manager": "Manage wireless\nconnections and\ninterface switching",
+    " Pwnagotchi": "Run real Pwnagotchi\nwith Bettercap AI,\nradar & companion UI",
     " Other features": "Additional tools\nand system\nconfiguration",
     " Read file": "View captured\ndata and scan\nresults",
     " Payload": "Execute custom\nPython scripts\nand tools",

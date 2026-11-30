@@ -326,7 +326,7 @@ class TestBuiltInUserGuide(unittest.TestCase):
 
         missing = sorted(expected_ids - documented_ids)
         self.assertEqual(missing, [], f"Undocumented user-facing payloads: {missing}")
-        self.assertEqual(len(documented_ids), 328)
+        self.assertEqual(len(documented_ids), 329)
 
         # Full-text search matches deep tools and ranks direct tool matches first + auto-scrolls!
         self.assertTrue(any(t["id"] == "kbd_mouse" for t in rj_guide.filter_topics(topics, query="ctrl+alt+m")))

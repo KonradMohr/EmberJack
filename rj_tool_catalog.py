@@ -67,7 +67,7 @@ CATEGORY_META: Dict[str, Tuple[str, str, str]] = {'ai': ('AI & Machine Learning'
                'maps & tools (Payload -> utilities).'),
  'wifi': ('WiFi Wireless Auditing',
           'WIFI',
-          '19 wireless security tools: handshakes, PMKID, Evil Twin, Captive Portal, Karma, WPS & '
+          '20 wireless security tools: handshakes, PMKID, Evil Twin, Captive Portal, Karma, WPS & '
           'Pwnagotchi (Payload -> wifi).')}
 
 # category_key -> list of {'id', 'title', 'desc', 'hw'}
@@ -1811,12 +1811,18 @@ TOOL_CATALOG: Dict[str, List[dict]] = {'ai': [{'desc': 'Real-time bird species d
            'hw': ['USB WiFi Monitor'],
            'id': 'pmkid_grab',
            'title': 'PMKID Hash Grabber'},
-          {'desc': 'Automated WiFi handshake and PMKID hunter with pixel-art face UI. Full 4-way handshake '
-                   'capture (passive EAPOL sniffing) Half-handshake capture (2+ EAPOL messages, crackable '
-                   'with hashcat) PMKID capture via RSN IE parsing + active.',
+          {'desc': 'Full vendored jayofelony/pwnagotchi + Bettercap companion with a native Obsidian Ember '
+                   'cockpit UI (LIVE avatar, RADAR AP table, LOOT browser, CTRL, CFG & LOGS), background '
+                   'daemon persistence, and NetworkManager-safe monitor mode.',
+           'hw': ['USB WiFi Monitor'],
+           'id': 'pwnagotchi',
+           'title': 'Pwnagotchi'},
+          {'desc': 'Standalone lightweight Scapy WiFi handshake and PMKID hunter with pixel-art face UI. '
+                   'Full 4-way handshake capture, half-handshake capture, and PMKID capture without '
+                   'requiring Bettercap.',
            'hw': [],
            'id': 'raspygotchi',
-           'title': 'Pwnagotchi'},
+           'title': 'Raspygotchi (Lite)'},
           {'desc': 'Broadcast multiple SSIDs simultaneously using scapy beacon injection. Each SSID gets a '
                    'random but persistent BSSID. Built-in list plus custom entries from config.',
            'hw': ['USB WiFi Monitor'],
